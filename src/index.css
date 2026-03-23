@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-luxury-black: #000000;
+  --color-luxury-grey: #1c1c1c;
+  --color-luxury-gold: #d4af37;
+  --color-luxury-green: #004225;
+  --font-luxury: "Inter", "system-ui", "sans-serif";
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-luxury-black text-white font-luxury antialiased;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Glassmorphism utility */
+.glass {
+  @apply bg-black/70 backdrop-blur-md border-b border-white/10;
+}
+
+/* Luxury button */
+.btn-luxury {
+  @apply px-8 py-3 rounded-full font-medium transition-all duration-300;
+}
+
+.btn-primary {
+  @apply bg-white text-black hover:bg-white/90;
+}
+
+.btn-secondary {
+  @apply bg-transparent border border-white/30 hover:bg-white hover:text-black;
+}
+
+/* Gradients */
+.bg-vibrant-gradient {
+  background: radial-gradient(circle at center, #1c1c1c 0%, #000000 100%);
+}
